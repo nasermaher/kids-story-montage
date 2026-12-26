@@ -1,2 +1,9 @@
 node_modules/
 video/out/*.png
+book/out/*.png
+book/soroban/out/
+__pycache__/
+books/*/original/
+books/*/characters/
+books/*/new/
+books/*/print/
