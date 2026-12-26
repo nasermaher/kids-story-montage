@@ -5,7 +5,7 @@
 ## طريقة الاستخدام
 1. أرفق صورة الصفحة القديمة كمرجع **للأسلوب فقط**.
 2. كل برومبت = `STYLE` + `LAYOUT` + وصف الصفحة + `NO-TEXT`.
-3. اختر 4:3 (أقرب نسبة لـ A4)، ثم اضبط القص في برنامج التصميم.
+3. اختر 4:3 (أقرب نسبة لـ A4) وأعلى دقة متاحة، ثم اضبط القص في برنامج التصميم.
 4. تأكّد أن الرسم لا يشبه رسم الصفحة القديمة. إن أشبهه، أعد التوليد.
 
 ## الكتل الثابتة
@@ -20,7 +20,7 @@ Landscape page. Keep the left 8% plain for wire binding and the top 18% calm and
 ```
 **NO-TEXT**
 ```
-No text, no letters, no numbers, no logos, no watermark, no frames.
+No text, no letters, no numbers, no logos, no watermark, no frames. Flat digital page artwork seen straight on, not a photograph: no spiral binding, no notebook, no paper edges, no perforation or margin lines, no shadows, pure white unprinted areas.
 ```
 
 ## الصفحات
